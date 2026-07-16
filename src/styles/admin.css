@@ -1,0 +1,494 @@
+/* =========================
+   GLOBAL
+========================= */
+
+body{
+
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#000;
+
+}
+
+
+/* =========================
+   ADMIN LOGIN
+========================= */
+
+.admin-login{
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+.login-box{
+
+    background:#111;
+    border:2px solid red;
+    padding:40px;
+    width:350px;
+    border-radius:15px;
+
+    box-shadow:0 0 25px rgba(255,0,0,.3);
+
+}
+
+
+
+.login-box h1{
+
+    color:red;
+    text-align:center;
+
+}
+
+
+.login-box h2{
+
+    color:white;
+    text-align:center;
+
+}
+
+
+
+.login-box input{
+
+    width:100%;
+    padding:12px;
+
+    margin:10px 0;
+
+    background:#222;
+    color:white;
+
+    border:1px solid red;
+
+    border-radius:6px;
+
+    box-sizing:border-box;
+
+}
+
+
+
+.login-box button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:red;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+}
+
+
+
+
+/* =========================
+   ADMIN DASHBOARD
+========================= */
+
+
+.admin-page{
+
+    padding:40px 5%;
+
+    color:white;
+
+}
+
+
+
+.admin-page h1{
+
+    color:red;
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+.dashboard-cards{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+}
+
+
+
+.admin-card{
+
+    background:#111;
+
+    border:1px solid red;
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    box-shadow:0 0 15px rgba(255,0,0,.2);
+
+}
+
+
+
+.admin-card h2{
+
+    color:white;
+
+}
+
+
+
+.admin-card h1{
+
+    color:red;
+
+}
+
+
+
+
+
+/* =========================
+ ADMIN LINKS
+========================= */
+
+
+.admin-links{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:40px;
+
+}
+
+
+
+.admin-links a{
+
+    background:red;
+
+    color:white;
+
+    padding:12px 25px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+
+
+
+/* =========================
+ PRODUCT FORM
+========================= */
+
+
+.product-form{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(200px,1fr));
+
+    gap:15px;
+
+}
+
+
+
+.product-form input,
+.product-form select{
+
+
+    padding:12px;
+
+    background:#111;
+
+    color:white;
+
+    border:1px solid red;
+
+    border-radius:6px;
+
+}
+
+
+
+
+.product-form button{
+
+    background:red;
+
+    color:white;
+
+    border:none;
+
+    padding:12px;
+
+    cursor:pointer;
+
+    border-radius:6px;
+
+}
+
+
+
+
+/* =========================
+ TABLE
+========================= */
+
+
+.table-container{
+
+    overflow-x:auto;
+
+    background:#111;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    border:1px solid red;
+
+}
+
+
+
+
+.product-table{
+
+    width:100%;
+
+    min-width:1000px;
+
+    border-collapse:collapse;
+
+}
+
+
+
+.product-table th{
+
+    background:red;
+
+    color:white;
+
+    padding:15px;
+
+}
+
+
+
+.product-table td{
+
+    color:white;
+
+    border-bottom:1px solid #333;
+
+    padding:12px;
+
+    text-align:center;
+
+}
+
+
+
+.product-table tr:hover{
+
+    background:#1a1a1a;
+
+}
+
+
+
+
+
+/* DTDC INPUT */
+
+
+.product-table input{
+
+    width:120px;
+
+    padding:8px;
+
+    background:#000;
+
+    color:white;
+
+    border:1px solid red;
+
+    border-radius:5px;
+
+}
+
+
+
+
+/* BUTTONS */
+
+
+.product-table button{
+
+    background:red;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 14px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+}
+
+
+
+.edit-btn{
+
+    background:green !important;
+
+}
+
+
+
+.delete-btn{
+
+    background:#c00 !important;
+
+}
+
+
+
+
+/* STATUS SELECT */
+
+
+.product-table select{
+
+    background:#000;
+
+    color:white;
+
+    border:1px solid red;
+
+    padding:8px;
+
+    border-radius:5px;
+
+}
+
+
+
+
+
+/* =========================
+ IMAGE PREVIEW
+========================= */
+
+
+.image-preview{
+
+    text-align:center;
+
+    margin-top:20px;
+
+}
+
+
+.image-preview p{
+
+    color:white;
+
+}
+
+
+
+.preview-image{
+
+    width:150px;
+
+    height:150px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+    border:2px solid red;
+
+}
+
+
+
+
+
+/* =========================
+ MOBILE
+========================= */
+
+
+@media(max-width:768px){
+
+
+.admin-page{
+
+    padding:20px 10px;
+
+}
+
+
+.admin-links{
+
+    flex-direction:column;
+
+}
+
+
+
+.product-table{
+
+    font-size:13px;
+
+}
+
+
+}

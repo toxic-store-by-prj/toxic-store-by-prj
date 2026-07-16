@@ -1,0 +1,315 @@
+.header {
+
+  position: sticky;
+  top:0;
+
+  width:100%;
+
+  min-height:75px;
+
+  background:#000;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  gap:20px;
+
+  padding:0 35px;
+
+  z-index:999;
+
+  border-bottom:2px solid red;
+
+}
+
+
+/* LOGO */
+
+.logo{
+
+  color:white;
+
+  text-decoration:none;
+
+  font-size:28px;
+
+  font-weight:800;
+
+  white-space:nowrap;
+
+}
+
+
+.logo span{
+
+  color:red;
+
+}
+
+
+
+/* SEARCH */
+
+.search-box{
+
+  flex:1;
+
+  max-width:600px;
+
+  display:flex;
+
+}
+
+
+
+.search-box input{
+
+  flex:1;
+
+  height:42px;
+
+  padding:0 15px;
+
+  background:#111;
+
+  color:white;
+
+  border:1px solid red;
+
+  outline:none;
+
+  border-radius:6px 0 0 6px;
+
+}
+
+
+
+.search-box button{
+
+  width:55px;
+
+  height:42px;
+
+  background:red;
+
+  border:none;
+
+  color:white;
+
+  cursor:pointer;
+
+  border-radius:0 6px 6px 0;
+
+}
+
+
+
+
+/* ICONS */
+
+
+.header-icons{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:18px;
+
+}
+
+
+.icon{
+
+  position:relative;
+
+  color:white;
+
+  text-decoration:none;
+
+}
+
+
+
+.icon:hover{
+
+  color:red;
+
+}
+
+
+
+.icon span{
+
+  position:absolute;
+
+  top:-8px;
+
+  right:-10px;
+
+  width:18px;
+
+  height:18px;
+
+  background:red;
+
+  color:white;
+
+  border-radius:50%;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  font-size:11px;
+
+}
+
+
+
+
+
+/* ADMIN */
+
+
+.admin-link{
+
+  background:red;
+
+  color:white;
+
+  padding:8px 14px;
+
+  border-radius:5px;
+
+  text-decoration:none;
+
+  font-size:14px;
+
+}
+
+
+
+
+
+
+
+/* TABLET */
+
+@media(max-width:900px){
+
+
+.header{
+
+  flex-wrap:wrap;
+
+  padding:15px 20px;
+
+}
+
+
+
+.logo{
+
+  font-size:23px;
+
+}
+
+
+
+.search-box{
+
+  order:3;
+
+  width:100%;
+
+  max-width:none;
+
+}
+
+
+
+.header-icons{
+
+  gap:12px;
+
+}
+
+
+
+.admin-link{
+
+  display:none;
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* MOBILE */
+
+@media(max-width:480px){
+
+
+.header{
+
+  justify-content:center;
+
+  gap:12px;
+
+}
+
+
+
+.logo{
+
+  width:100%;
+
+  text-align:center;
+
+  font-size:22px;
+
+}
+
+
+
+.header-icons{
+
+  width:100%;
+
+  justify-content:center;
+
+}
+
+
+
+.search-box input{
+
+  height:38px;
+
+}
+
+
+
+.search-box button{
+
+  height:38px;
+
+  width:45px;
+
+}
+
+
+
+}

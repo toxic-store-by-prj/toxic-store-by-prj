@@ -1,0 +1,56 @@
+.checkout{
+
+max-width:700px;
+
+margin:auto;
+
+padding:40px;
+
+}
+
+.checkout input,
+.checkout textarea{
+
+width:100%;
+
+padding:15px;
+
+margin:15px 0;
+
+font-size:16px;
+
+}
+
+.payment-box{
+
+background:#111;
+
+color:white;
+
+padding:20px;
+
+border-radius:10px;
+
+margin:20px 0;
+
+}
+
+.checkout button{
+
+width:100%;
+
+padding:18px;
+
+background:#ff0000;
+
+color:white;
+
+font-size:18px;
+
+border:none;
+
+cursor:pointer;
+
+border-radius:8px;
+
+}

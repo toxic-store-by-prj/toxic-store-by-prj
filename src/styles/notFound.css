@@ -1,0 +1,120 @@
+.not-found {
+
+  min-height:100vh;
+
+  background:#000;
+
+  color:white;
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+  align-items:center;
+
+  text-align:center;
+
+  padding:20px;
+
+}
+
+
+
+.not-found h1 {
+
+  font-size:120px;
+
+  font-weight:900;
+
+  color:red;
+
+  margin:0;
+
+  text-shadow:0 0 20px red;
+
+}
+
+
+
+.not-found h2 {
+
+  font-size:35px;
+
+  margin:10px 0;
+
+}
+
+
+
+.not-found p {
+
+  color:#aaa;
+
+  font-size:16px;
+
+  margin:15px 0 25px;
+
+}
+
+
+
+.not-found button {
+
+
+  padding:12px 35px;
+
+  background:red;
+
+  color:white;
+
+  border:none;
+
+  border-radius:6px;
+
+  cursor:pointer;
+
+  font-size:16px;
+
+  font-weight:bold;
+
+  transition:0.3s;
+
+}
+
+
+
+.not-found button:hover {
+
+
+  background:white;
+
+  color:red;
+
+  transform:scale(1.05);
+
+}
+
+
+
+
+
+@media(max-width:600px){
+
+
+  .not-found h1{
+
+    font-size:80px;
+
+  }
+
+
+  .not-found h2{
+
+    font-size:25px;
+
+  }
+
+
+}

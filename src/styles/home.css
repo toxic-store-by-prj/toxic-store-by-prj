@@ -1,0 +1,208 @@
+/* ================= CATEGORY SECTION ================= */
+
+.category-banner{
+  width:100%;
+  padding:60px 5%;
+  background:#000;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+
+/* ================= CARD ================= */
+
+.category-box{
+  position:relative;
+  height:380px;
+  overflow:hidden;
+  border-radius:18px;
+  text-decoration:none;
+  background:#111;
+  border:2px solid rgba(255,0,0,.25);
+  transition:.35s ease;
+  box-shadow:0 10px 30px rgba(255,0,0,.12);
+}
+
+.category-box:hover{
+  transform:translateY(-8px);
+  border-color:red;
+  box-shadow:0 20px 45px rgba(255,0,0,.35);
+}
+
+/* ================= IMAGE ================= */
+
+.category-box img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .6s ease;
+}
+
+.category-box:hover img{
+  transform:scale(1.12);
+}
+
+/* ================= DARK OVERLAY ================= */
+
+.overlay{
+  position:absolute;
+  inset:0;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+
+  padding:28px;
+
+  background:linear-gradient(
+      to top,
+      rgba(0,0,0,.96) 5%,
+      rgba(0,0,0,.55) 45%,
+      rgba(0,0,0,.1) 100%
+  );
+}
+
+/* ================= TITLE ================= */
+
+.overlay h2{
+  color:#ff2b2b;
+  font-size:34px;
+  font-weight:800;
+  margin-bottom:8px;
+  letter-spacing:1px;
+}
+
+/* ================= SUB TITLE ================= */
+
+.overlay p{
+  color:#fff;
+  font-size:16px;
+  margin-bottom:18px;
+}
+
+/* ================= BUTTON ================= */
+
+.overlay::after{
+  content:"SHOP NOW →";
+
+  width:170px;
+  text-align:center;
+
+  padding:12px 0;
+
+  background:red;
+  color:#fff;
+
+  font-size:15px;
+  font-weight:700;
+
+  border-radius:30px;
+
+  transition:.3s;
+}
+
+.category-box:hover .overlay::after{
+  background:#fff;
+  color:red;
+}
+
+/* ================= TABLET ================= */
+
+@media(max-width:900px){
+
+.category-banner{
+grid-template-columns:repeat(2,1fr);
+padding:40px 20px;
+gap:20px;
+}
+
+.category-box{
+height:320px;
+}
+
+.overlay h2{
+font-size:28px;
+}
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:600px){
+
+.category-banner{
+grid-template-columns:1fr;
+padding:20px;
+gap:18px;
+}
+
+.category-box{
+height:260px;
+}
+
+.overlay{
+padding:20px;
+}
+
+.overlay h2{
+font-size:24px;
+}
+
+.overlay p{
+font-size:14px;
+}
+
+.overlay::after{
+width:150px;
+font-size:14px;
+}
+
+}
+.tracking-section{
+    width:100%;
+    padding:70px 20px;
+    background:#111;
+    text-align:center;
+}
+
+.tracking-section h2{
+    color:#fff;
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.tracking-section p{
+    color:#bbb;
+    margin-bottom:25px;
+}
+
+.tracking-box{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.tracking-box input{
+    width:350px;
+    max-width:90%;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.tracking-box button{
+    padding:15px 35px;
+    background:#e60023;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.tracking-box button:hover{
+    background:#c4001d;
+}

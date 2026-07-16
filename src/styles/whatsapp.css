@@ -1,0 +1,89 @@
+/* ================= WHATSAPP FLOAT BUTTON ================= */
+
+.whatsapp-btn{
+
+  position:fixed;
+
+  right:25px;
+
+  bottom:25px;
+
+  width:65px;
+
+  height:65px;
+
+  background:#25D366;
+
+  border-radius:50%;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  text-decoration:none;
+
+  box-shadow:0 0 20px rgba(37,211,102,.5);
+
+  z-index:9999;
+
+  transition:.3s;
+
+}
+
+
+/* ICON */
+
+.whatsapp-btn img{
+
+  width:38px;
+
+  height:38px;
+
+  object-fit:contain;
+
+}
+
+
+
+/* HOVER */
+
+.whatsapp-btn:hover{
+
+  transform:scale(1.12);
+
+  box-shadow:0 0 30px rgba(37,211,102,.8);
+
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:576px){
+
+
+  .whatsapp-btn{
+
+    width:55px;
+
+    height:55px;
+
+    right:15px;
+
+    bottom:15px;
+
+  }
+
+
+  .whatsapp-btn img{
+
+    width:32px;
+
+    height:32px;
+
+  }
+
+
+}

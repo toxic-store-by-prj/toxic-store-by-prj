@@ -1,0 +1,324 @@
+/* =========================
+   WISHLIST PAGE
+========================= */
+
+.wishlist-page{
+
+padding:40px;
+
+max-width:1300px;
+
+margin:auto;
+
+background:#000;
+
+min-height:100vh;
+
+color:white;
+
+}
+
+
+
+.wishlist-page h1{
+
+text-align:center;
+
+margin-bottom:40px;
+
+color:red;
+
+font-size:35px;
+
+}
+
+
+
+/* =========================
+   GRID
+========================= */
+
+
+.wishlist-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+}
+
+
+
+
+
+
+/* =========================
+   CARD
+========================= */
+
+
+.wishlist-card{
+
+background:#111;
+
+border:1px solid red;
+
+border-radius:12px;
+
+overflow:hidden;
+
+transition:.3s;
+
+}
+
+
+
+
+.wishlist-card:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 10px 25px rgba(255,0,0,.3);
+
+}
+
+
+
+
+
+.wishlist-card img{
+
+width:100%;
+
+height:300px;
+
+object-fit:cover;
+
+}
+
+
+
+
+
+.wishlist-card h3{
+
+padding:15px 15px 0;
+
+color:white;
+
+font-size:20px;
+
+}
+
+
+
+
+
+.wishlist-card p{
+
+padding:0 15px;
+
+color:#aaa;
+
+font-size:16px;
+
+}
+
+
+
+
+.wishlist-card h2{
+
+padding:10px 15px;
+
+color:red;
+
+font-size:22px;
+
+}
+
+
+
+
+
+
+
+/* =========================
+ BUTTONS
+========================= */
+
+
+.wishlist-buttons{
+
+display:flex;
+
+gap:10px;
+
+padding:15px;
+
+}
+
+
+
+
+
+.cart-btn{
+
+flex:1;
+
+background:red;
+
+color:white;
+
+border:none;
+
+padding:12px;
+
+cursor:pointer;
+
+border-radius:6px;
+
+font-weight:bold;
+
+}
+
+
+
+
+
+.remove-btn{
+
+flex:1;
+
+background:#333;
+
+color:white;
+
+border:1px solid red;
+
+padding:12px;
+
+cursor:pointer;
+
+border-radius:6px;
+
+}
+
+
+
+
+
+.cart-btn:hover{
+
+background:white;
+
+color:black;
+
+}
+
+
+
+
+
+.remove-btn:hover{
+
+background:red;
+
+}
+
+
+
+
+
+
+
+/* =========================
+ EMPTY
+========================= */
+
+
+.empty{
+
+text-align:center;
+
+padding:80px;
+
+}
+
+
+
+
+.empty h2{
+
+color:white;
+
+}
+
+
+
+
+.empty a{
+
+display:inline-block;
+
+margin-top:20px;
+
+background:red;
+
+color:white;
+
+padding:12px 25px;
+
+text-decoration:none;
+
+border-radius:6px;
+
+}
+
+
+
+
+
+
+/* =========================
+ MOBILE
+========================= */
+
+
+@media(max-width:600px){
+
+
+.wishlist-page{
+
+padding:20px;
+
+}
+
+
+.wishlist-page h1{
+
+font-size:28px;
+
+}
+
+
+
+.wishlist-card img{
+
+height:250px;
+
+}
+
+
+
+.wishlist-buttons{
+
+flex-direction:column;
+
+}
+
+
+}

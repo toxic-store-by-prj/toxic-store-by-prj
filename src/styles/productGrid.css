@@ -1,0 +1,29 @@
+.product-section{
+    padding:40px 5%;
+}
+
+.product-section h2{
+    color:#fff;
+    margin-bottom:25px;
+    font-size:30px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+    gap:25px;
+}.product-section{
+    padding:40px 5%;
+}
+
+.product-section h2{
+    color:#fff;
+    margin-bottom:25px;
+    font-size:30px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+    gap:25px;
+}
